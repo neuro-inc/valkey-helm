@@ -342,22 +342,23 @@ trio = ["trio (>=0.32.0)"]
 
 [[package]]
 name = "apolo-app-types"
-version = "26.4.2"
+version = "26.12.0"
 description = "Apolo Platform App Types."
 optional = false
-python-versions = "<4.0,>=3.10.0"
+python-versions = "<4.0,>=3.11.0"
 groups = ["main"]
 files = [
-    {file = "apolo_app_types-26.4.2-py3-none-any.whl", hash = "sha256:5f3d2d10f16b2cfb9165adc5c4257dbc2af2a88e20f825d8c4305877c0c42394"},
-    {file = "apolo_app_types-26.4.2.tar.gz", hash = "sha256:009309333df9a1ddfbfa7896003dcebca9a0d1b87b4f3b8e102c3176a7fd0f40"},
+    {file = "apolo_app_types-26.12.0-py3-none-any.whl", hash = "sha256:b4c0f7f971bb3ddacc467b0e1b7dd6d08cfcecf0b7812c6a0a4e67aaf6a9ada8"},
+    {file = "apolo_app_types-26.12.0.tar.gz", hash = "sha256:8cc89153e5fec856a92434bcf9cd437c8503ffaf2360c841dcc9c6d7a6b94eeb"},
 ]
 
 [package.dependencies]
 apolo-sdk = ">=26.3.0,<27.0.0"
+certifi = ">=2026.10.18"
 click = ">=8.3.2,<9.0.0"
-httpx = ">=0.28.0,<0.29.0"
+httpx = ">=0.28,<0.30"
 jsonref = ">=1.1.0,<2.0.0"
-kubernetes = ">=35.0.0,<36.0.0"
+kubernetes = ">=35,<37"
 pydantic = ">=2.12.5,<3.0.0"
 pyyaml = ">=6.0.3,<7.0.0"
 tenacity = ">=9.1.2,<10.0.0"
@@ -3149,4 +3150,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13.0,<4.0"
-content-hash = "f35a79ad99c5b1d738f201653b4a14a1fdcfea35692f8bba6622e21aba861f5e"
+content-hash = "f71639a79c3afdde564b9881bf318a7e2fa9d0efdde86ce3737a8ae89f8ea259"
