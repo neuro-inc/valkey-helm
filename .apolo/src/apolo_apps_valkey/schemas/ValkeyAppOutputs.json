@@ -71,7 +71,7 @@
       "x-is-configurable": true,
       "x-meta-type": "inline",
       "x-title": "",
-      "x-type": "ValkeyConnectionInfo"
+      "x-type": "RESPApi"
     },
     "ServiceAPI_WebApp_": {
       "properties": {
@@ -115,7 +115,7 @@
       "x-is-configurable": true,
       "x-meta-type": "inline",
       "x-title": "Service APIs",
-      "x-type": "ServiceAPI[GrpcAPI]"
+      "x-type": "ServiceAPI[WebApp]"
     },
     "ValkeyConnectionInfo": {
       "properties": {
@@ -221,7 +221,7 @@
       "x-is-configurable": true,
       "x-meta-type": "inline",
       "x-title": "HTTP API",
-      "x-type": "OpenAICompatibleEmbeddingsRestAPI"
+      "x-type": "WebApp"
     }
   },
   "properties": {
